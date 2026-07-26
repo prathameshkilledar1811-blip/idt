@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Threads of Power: The Banarasi Weaving Ecosystem</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+body{font-family:Inter,sans-serif;background:#f8f3e8;color:#222;scroll-behavior:smooth}
+.serif{font-family:"Playfair Display",serif}
+.hero{min-height:100vh;background:linear-gradient(rgba(20,10,10,.7),rgba(20,10,10,.7)),url("https://images.unsplash.com/photo-1518225310737-6d12bd1145d9?auto=format&fit=crop&w=1600&q=80") center/cover;color:#fff;display:flex;align-items:center}
+.reveal{opacity:0;transform:translateY(20px);transition:.8s}
+.reveal.visible{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<section class="hero">
+<div class="max-w-5xl mx-auto px-6">
+<p class="uppercase tracking-[0.3em] text-sm">The Banarasi Weaving Ecosystem</p>
+<h1 class="serif text-6xl font-bold mt-4">Threads of Power</h1>
+<p class="text-xl mt-6">How Banarasi weaving navigated shifts in institutions, purpose, and stakeholders.</p>
+<div class="mt-8 bg-white/10 p-6 rounded-xl max-w-3xl">
+Banarasi weaving evolved from a household craft embedded in kinship into a fragmented value chain governed by capital, mechanisation, and digital market access. The central question: Did the weaver retain control over the value created?
+</div>
+</div>
+</section>
+
+<section class="max-w-6xl mx-auto py-20 px-6">
+<h2 class="serif text-4xl font-bold text-[#8f1d2c]">Historical Timeline</h2>
+<ul class="mt-8 space-y-6">
+<li><b>14th–17th Century:</b> Mughal patronage, Persian motifs and the Golden Age.</li>
+<li><b>1757–1947:</b> Colonial commercialization and dependence on merchant capital.</li>
+<li><b>1947 Onwards:</b> Cooperative models and mechanized power looms.</li>
+<li><b>2009:</b> GI tag granted.</li>
+<li><b>2017/2020:</b> GST and pandemic supply-chain disruption.</li>
+</ul>
+</section>
+
+<section class="bg-[#efe5d0] py-20">
+<div class="max-w-6xl mx-auto px-6">
+<h2 class="serif text-4xl font-bold text-[#8f1d2c]">Value Chain</h2>
+<div class="grid md:grid-cols-2 gap-8 mt-10">
+<div class="bg-white rounded-xl p-6 shadow">
+<h3 class="serif text-2xl font-bold">Artisan / Bunkar</h3>
+<ul class="list-disc pl-5 mt-4">
+<li>Traditional skill</li>
+<li>Production & livelihood risk</li>
+<li>Generational debt</li>
+</ul>
+</div>
+<div class="bg-white rounded-xl p-6 shadow">
+<h3 class="serif text-2xl font-bold">Intermediaries / Gaddidars</h3>
+<ul class="list-disc pl-5 mt-4">
+<li>Control silk & zari</li>
+<li>Control capital and orders</li>
+<li>Control pricing</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="max-w-6xl mx-auto py-20 px-6">
+<h2 class="serif text-4xl font-bold text-[#8f1d2c]">Modern Adaptations</h2>
+<div class="grid md:grid-cols-3 gap-6 mt-10">
+<div class="border rounded-xl p-6"><h3 class="font-bold text-xl">JDS Banaras</h3><p class="mt-3">Traditional B2B wholesale house founded in 1913 employing 3,000+ weavers.</p></div>
+<div class="border rounded-xl p-6"><h3 class="font-bold text-xl">Ekaya Banaras</h3><p class="mt-3">Luxury D2C brand founded in 2012 with an India Modern aesthetic.</p></div>
+<div class="border rounded-xl p-6"><h3 class="font-bold text-xl">Tilfi Banaras</h3><p class="mt-3">Digital-first revivalist founded in 2016 that internalizes production risk.</p></div>
+</div>
+</section>
+
+<footer class="bg-[#1f2430] text-white py-12 text-center">
+<p class="serif text-2xl">Across every regime, the artisan retained the skill—but another actor increasingly controlled the value.</p>
+</footer>
+
+<script>
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}));
+document.querySelectorAll('.reveal').forEach(x=>obs.observe(x));
+</script>
+</body>
+</html>
